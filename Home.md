@@ -1,0 +1,1 @@
+Itt lehet hosszasan írni a projekt céljáról.
